@@ -413,12 +413,4 @@ jobs:
           # a previous attempt), we just look it up.
           RELEASE_RESPONSE=$(curl -sS -X POST \
             -H "$AUTH_HEADER" -H "$ACCEPT" -H "$API_VERSION" -H "Content-Type: application/json" \
-            "$REPO_API/r
-                  - name: Upload APK
-        uses: actions/upload-artifact@5d5d22a31266ced268874388b861e4b58bb5c2f3
-        if: always()
-        with:
-          name: NeedNow-APK
-          path: |
-            **/*.apk
-          if-no-files-found: warn
+            "$REPO_API/r            "$REPO_API/r
